@@ -23,3 +23,5 @@ registry = "https://mirrors.ustc.edu.cn/crates.io-index/"
 cargo build --release
 
 6、编译好的结果在 3dtile/target/release 目录
+
+7、本工程的预编译lib和dll均为64位平台，暂不支持在32位平台。
