@@ -19,8 +19,13 @@ replace-with = 'ustc'
 [source.ustc]
 registry = "https://mirrors.ustc.edu.cn/crates.io-index/"
 ```
-5、命令行进入 3dtile 目录，执行命令：
-cargo build --release
+5、使用 git clone 下载源码（部分用户反馈http下载导致无法编译）
+
+`git clone https://github.com/fanvanzh/3dtiles.git`
+
+命令行进入 3dtile 目录，执行命令：
+
+`cargo build --release`
 
 6、编译好的结果在 3dtile/target/release 目录
 
