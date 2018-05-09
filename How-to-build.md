@@ -1,6 +1,6 @@
 # 编译说明：
 
-1、安装 vs 2015 或 vc 2015 c++ build tools。
+1、安装 vs 2015 或 vc 2015 c++ build tools （update 3）。
 
 2、设置 rustup 的代理 (环境变量）：
 ```
