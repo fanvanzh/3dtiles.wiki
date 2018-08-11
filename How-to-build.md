@@ -2,10 +2,10 @@
 
 1、安装 vs 2015（update 3）或 vc 2015 c++ build tools（update 3）。
 
-2、设置 rustup 的代理 (环境变量）：
+2、设置 rustup 的代理 (环境变量）：(for chinese user only)
 ```
-RUSTUP_DIST_SERVER=http://mirrors.ustc.edu.cn/rust-static
-RUSTUP_UPDATE_ROOT=http://mirrors.ustc.edu.cn/rust-static/rustup
+set RUSTUP_DIST_SERVER=http://mirrors.ustc.edu.cn/rust-static
+set RUSTUP_UPDATE_ROOT=http://mirrors.ustc.edu.cn/rust-static/rustup
 ```
 3、下载 rustup-init.exe 自动安装工具并按默认执行， 链接： [rustup_init.exe](https://static.rust-lang.org/rustup/dist/i686-pc-windows-gnu/rustup-init.exe)
 
