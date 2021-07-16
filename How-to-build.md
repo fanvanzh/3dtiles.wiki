@@ -37,4 +37,5 @@ export LD_LIBRARY_PATH=./lib
 ./target/release/_3dtile
 ```
 5、已知问题：
-5.1、缺少 osg plugin 库，待解决
+
+* 缺少 osg plugin 库，待解决
