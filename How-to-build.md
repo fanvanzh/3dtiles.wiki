@@ -13,7 +13,15 @@ set RUSTUP_UPDATE_ROOT=http://mirrors.ustc.edu.cn/rust-static/rustup
 
 `git clone https://github.com/fanvanzh/3dtiles.git`
 
-命令行进入 3dtile 目录，执行命令：
+* 中国区用户可设置 cargo 源代理, 编辑 $HOME/.cargo/config 文件:
+```
+[source.crates-io]
+registry = "https://github.com/rust-lang/crates.io-index"
+replace-with="ustc"
+[source.ustc]
+registry = "https://mirrors.ustc.edu.cn/crates.io-index"
+```
+* 命令行进入 3dtile 目录，执行命令：
 
 `cargo build --release`
 
