@@ -35,15 +35,19 @@ registry = "https://mirrors.ustc.edu.cn/crates.io-index"
 
 2、安装 rust，详见 rust 官方网站
 
-3、执行 cargo build
+3、使用 linux_osg_370 分支
+```
+git checkout linux_osg_370
+```
 
-`cargo build --release`
+4、执行 cargo build
 
-4、设置运行库路径然后运行
+```
+cargo build --release
+```
+
+5、设置运行库路径然后运行
 ```
 export LD_LIBRARY_PATH=./lib
 ./target/release/_3dtile
 ```
-5、已知问题：
-
-* 缺少 osg plugin 库，待解决
