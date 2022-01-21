@@ -42,6 +42,7 @@ git checkout linux_osg_370
 
 4、执行 cargo build
 预编译 lib 仅适用于 centos-7.3-x86-64, 其他 linux 版本需要自行编译 osg 并更新 lib 目录。
+
 pull "https://github.com/openscenegraph/OpenSceneGraph.git" and build
 
 ```
