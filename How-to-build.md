@@ -42,13 +42,19 @@ git checkout linux_osg_370
 
 4、执行 cargo build
 
-预编译 lib 仅适用于 centos-7.3-x86-64, 其他 linux 版本需要自行编译 osg 并更新 lib 目录。
-
-pull "https://github.com/openscenegraph/OpenSceneGraph.git" and build
-
+仅适用于 centos-7.3-x86-64
 ```
 cargo build --release
 ```
+注意：
+其他 linux 版本需要自行编译 osg 并更新 lib 目录，步骤如下：
+```
+git clone https://github.com/openscenegraph/OpenSceneGraph.git
+-- config and make
+-- copy lib into 3dtile/lib
+cargo build --release
+```
+
 
 5、设置运行库路径然后运行
 ```
