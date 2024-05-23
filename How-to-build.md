@@ -1,4 +1,4 @@
-# Windows 编译说明：
+# Windows 编译说明
 
 1、安装 vs 2015（update 3）或更高版本。
 
