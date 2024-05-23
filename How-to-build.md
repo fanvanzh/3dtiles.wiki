@@ -1,6 +1,6 @@
 # Windows 编译说明：
 
-1、安装 vs 2015（update 3）或 vc 2015 c++ build tools（update 3）。
+1、安装 vs 2015（update 3）或更高版本。
 
 2、设置 rustup 的代理 (环境变量）：(for chinese user only)
 ```
@@ -26,38 +26,3 @@ registry = "https://mirrors.ustc.edu.cn/crates.io-index"
 `cargo build --release`
 
 5、编译好的结果在 3dtile/target/release 目录
-
-6、本工程的预编译lib和dll均为64位平台，暂不支持在32位平台。
-
-# Linux 编译说明：
-
-1、安装 GCC 编译环境
-
-2、安装 rust，详见 rust 官方网站
-
-3、使用 linux_osg_370 分支
-```
-git checkout linux_osg_370
-```
-
-4、执行 cargo build
-
-仅适用于 centos-7.3-x86-64
-```
-cargo build --release
-```
-注意：
-其他 linux 版本需要自行编译 osg 并更新 lib 目录，步骤如下：
-```
-git clone https://github.com/openscenegraph/OpenSceneGraph.git
--- config and make
--- copy lib into 3dtile/lib
-cargo build --release
-```
-
-
-5、设置运行库路径然后运行
-```
-export LD_LIBRARY_PATH=./lib
-./target/release/_3dtile
-```
